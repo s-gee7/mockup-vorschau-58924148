@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>GT Hub</title>
+<style>
+  :root{--b85:#C1D5FF;--b50:#0077D4;--b25:#003C70;--g1:#F4F6F9;--g2:#E3E7ED;--g3:#5B6676;--tx:#1E2A38;--gr:#4D823E;--ap:#F5A962;--ko:#E8735F}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:"Segoe UI",system-ui,sans-serif;background:#cfd6df;color:var(--tx);font-size:14px}
+  .win{width:1440px;margin:24px auto;background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 10px 40px rgba(0,0,0,.16)}
+  .winbar{display:flex;align-items:center;gap:12px;background:#E9ECF0;padding:6px 12px;font-size:12px;color:#444}
+  .addr{flex:1;background:#fff;border-radius:14px;padding:4px 12px;color:#444}
+  .winctl{display:flex;gap:18px;font-size:13px}
+  .top{display:flex;align-items:center;gap:20px;background:var(--b25);color:#fff;padding:12px 28px}
+  .logo{font-weight:700;font-size:18px;letter-spacing:.3px}
+  .nav{display:flex;gap:18px;font-size:13px}
+  .search{margin-left:auto;background:rgba(255,255,255,.15);border-radius:4px;padding:6px 14px;width:340px;font-size:13px}
+  .inbox{background:var(--ap);color:#3a2300;border-radius:12px;padding:3px 10px;font-size:12px;font-weight:600}
+  .crumb{padding:14px 28px 0;color:var(--g3);font-size:13px}
+  .crumb b{color:var(--b25)}
+  h1{margin:4px 28px 16px;font-size:26px;color:var(--b25);font-weight:600}
+  .grid{display:grid;grid-template-columns:330px 1fr 340px;gap:20px;padding:0 28px 28px}
+  .card{background:var(--g1);border-radius:8px;padding:18px}
+  .card h2{margin:0 0 10px;font-size:13px;text-transform:uppercase;letter-spacing:.6px;color:var(--b50)}
+  .card p{margin:0 0 12px;line-height:1.45}
+  .row{display:flex;justify-content:space-between;padding:7px 0;border-top:1px solid var(--g2);font-size:13px}
+  .row span:first-child{color:var(--g3)}
+  .lnk{display:block;color:var(--b50);text-decoration:none;padding:6px 0;font-size:13px}
+  .fr{display:flex;gap:10px;align-items:center;padding:6px 0;font-size:13px}
+  .fr .d{background:var(--b85);color:var(--b25);border-radius:4px;padding:2px 7px;font-weight:600;font-size:12px;min-width:56px;text-align:center}
+  .years{display:flex;gap:6px;margin-bottom:12px;align-items:center}
+  .yr{padding:7px 16px;border-radius:6px;background:var(--g1);color:var(--b25);font-weight:600}
+  .yr.on{background:var(--b25);color:#fff}
+  .prev{margin-left:auto;border:1.5px solid var(--b50);color:var(--b50);border-radius:6px;padding:6px 12px;font-weight:600;font-size:13px}
+  .filters{display:flex;gap:8px;margin-bottom:10px;flex-wrap:wrap}
+  .chip{background:#fff;border:1px solid var(--g2);border-radius:14px;padding:4px 12px;font-size:12px}
+  .chip.on{background:var(--b85);border-color:var(--b85);color:var(--b25);font-weight:600}
+  table{width:100%;border-collapse:collapse;font-size:13px}
+  th{text-align:left;color:var(--g3);font-weight:600;font-size:12px;padding:8px 8px;border-bottom:2px solid var(--g2)}
+  td{padding:9px 8px;border-bottom:1px solid var(--g2)}
+  td.n{color:var(--b25);font-weight:500}
+  .pill{border-radius:10px;padding:2px 9px;font-size:11px;font-weight:600}
+  .fin{background:#DCEBD7;color:#2c4d22}
+  .ent{background:#FCE3CB;color:#5a3300}
+  .ic{display:inline-block;width:18px;height:18px;border-radius:3px;margin-right:8px;vertical-align:-4px}
+  .pdf{background:#E8735F}.xls{background:#4D823E}.doc{background:#0077D4}
+  .note{font-size:12px;color:var(--g3);margin-top:10px}
+  .chat{display:flex;flex-direction:column;gap:10px}
+  .q{align-self:flex-end;background:var(--b50);color:#fff;border-radius:12px 12px 2px 12px;padding:9px 12px;max-width:85%}
+  .a{background:#fff;border:1px solid var(--g2);border-radius:12px 12px 12px 2px;padding:10px 12px;line-height:1.45}
+  .a a{color:var(--b50)}
+  .ask{background:#fff;border:1px solid var(--g2);border-radius:18px;padding:8px 14px;color:var(--g3);margin-top:6px}
+  .tag{font-size:11px;color:var(--g3)}
+</style>
+</head>
+<body>
+<div class="win">
+  <div class="winbar"><div class="addr">sharepoint/sites/GTHub/Themen/Koerperschaftsteuer</div><div class="winctl"><span>─</span><span>□</span><span>✕</span></div></div>
+  <div class="top">
+    <div class="logo">GT Hub</div>
+    <div class="nav"><span>Start</span><span>Ablage</span><span>Verzeichnis</span><span>Lösungen</span><span>Dashboard</span></div>
+    <div class="search">Suchen in GT Hub und GT Ablage</div>
+    <div class="inbox">Mein Eingang: 2</div>
+  </div>
+  <div class="crumb">Ablage › Erklärungen und Verfahren › <b>Körperschaftsteuer</b></div>
+  <h1>Körperschaftsteuer</h1>
+
+  <div class="grid">
+    <!-- links: Verzeichniszeile -->
+    <div>
+      <div class="card">
+        <h2>Über das Thema</h2>
+        <p>Jährliche Körperschaftsteuererklärungen der inländischen Gesellschaften, Bescheide, Einsprüche und Vorauszahlungen.</p>
+        <div class="row"><span>Zuständig</span><span>A. Beispiel</span></div>
+        <div class="row"><span>Vertretung</span><span>B. Muster</span></div>
+        <div class="row"><span>Schrank</span><span>Erklärungen und Verfahren</span></div>
+      </div>
+      <div class="card" style="margin-top:14px">
+        <h2>Im Jahr</h2>
+        <div class="fr"><span class="d">31.03.</span>Unterlagen an den Konzern</div>
+        <div class="fr"><span class="d">31.07.</span>Erklärung abgeben</div>
+        <div class="fr"><span class="d">vierteljährl.</span>Vorauszahlungen prüfen</div>
+      </div>
+      <div class="card" style="margin-top:14px">
+        <h2>Dazu</h2>
+        <a class="lnk" href="#">Fachlösung: Unterlagen Steuererklärungen ›</a>
+        <a class="lnk" href="#">Prozessbeschreibung Steuererklärungen (Tax CMS) ›</a>
+        <a class="lnk" href="#">Alle Bescheide aller Jahre ›</a>
+      </div>
+    </div>
+
+    <!-- Mitte: Ablage -->
+    <div>
+      <div class="years">
+        <span class="yr">2026</span><span class="yr on">2025</span><span class="yr">2024</span><span class="yr">2023</span><span class="yr">älter</span>
+        <span class="prev">← Vorjahr 2024 öffnen</span>
+      </div>
+      <div class="filters">
+        <span class="chip on">Alle Gesellschaften</span><span class="chip">Gesellschaft A</span><span class="chip">Gesellschaft B</span><span class="chip">Gesellschaft C</span>
+        <span class="chip">Nur Final</span><span class="chip">Mit Entwürfen</span>
+      </div>
+      <table>
+        <tr><th>Name</th><th>Art</th><th>Gesellschaft</th><th>Stand</th><th>Geändert</th></tr>
+        <tr><td class="n"><span class="ic pdf"></span>20261104 Gesellschaft A KSt 2025 Bescheid</td><td>Bescheid</td><td>Gesellschaft A</td><td><span class="pill fin">Final</span></td><td>04.11.2026</td></tr>
+        <tr><td class="n"><span class="ic pdf"></span>20261104 Gesellschaft A KSt 2025 Korrespondenz</td><td>Korrespondenz</td><td>Gesellschaft A</td><td><span class="pill fin">Final</span></td><td>04.11.2026</td></tr>
+        <tr><td class="n"><span class="ic pdf"></span>20260728 Gesellschaft A KSt 2025 Erklärung</td><td>Erklärung</td><td>Gesellschaft A</td><td><span class="pill fin">Final</span></td><td>28.07.2026</td></tr>
+        <tr><td class="n"><span class="ic xls"></span>20260715 Mehrere KSt 2025 Berechnung</td><td>Berechnung</td><td>Gesellschaft A, B</td><td><span class="pill fin">Final</span></td><td>15.07.2026</td></tr>
+        <tr><td class="n"><span class="ic pdf"></span>20260720 Gesellschaft B KSt 2025 Erklärung</td><td>Erklärung</td><td>Gesellschaft B</td><td><span class="pill fin">Final</span></td><td>20.07.2026</td></tr>
+        <tr><td class="n"><span class="ic doc"></span>20261120 Gesellschaft B KSt 2025 Einspruch</td><td>Einspruch</td><td>Gesellschaft B</td><td><span class="pill ent">Entwurf</span></td><td>20.11.2026</td></tr>
+        <tr><td class="n"><span class="ic pdf"></span>20260331 Mehrere KSt 2025 Unterlagen Konzern</td><td>Korrespondenz</td><td>Gesellschaft A, B, C</td><td><span class="pill fin">Final</span></td><td>31.03.2026</td></tr>
+      </table>
+      <div class="note">Ordner Körperschaftsteuer/2025. Die Liste ist die normale Bibliotheksansicht, gefiltert nach Thema und Jahr. Platzhalterdaten.</div>
+    </div>
+
+    <!-- rechts: Kompass -->
+    <div class="card">
+      <h2>GT Kompass</h2>
+      <div class="chat">
+        <div class="q">Wo finde ich den KSt-Bescheid 2024 von Gesellschaft B?</div>
+        <div class="a">Er liegt unter Erklärungen und Verfahren › Körperschaftsteuer › 2024. <a href="#">Gefilterte Ansicht öffnen</a><br><span class="tag">Quelle: GT Verzeichnis</span></div>
+        <div class="q">Wer vertritt A. Beispiel?</div>
+        <div class="a">B. Muster vertritt bei Körperschaftsteuer. <a href="#">Kontakt</a><br><span class="tag">Quelle: GT Verzeichnis</span></div>
+        <div class="ask">Frag den Kompass …</div>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

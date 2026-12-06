@@ -1,0 +1,3 @@
+# Vorschau
+
+Mockup mit Platzhalterdaten.
